@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genorare"
+version = "0.1.0"
+description = "GenoRare: Machine Learning & PRISM-Lite OpenFHE BFV-RNS Rare Disease Variant Prioritization Platform"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
